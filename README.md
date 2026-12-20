@@ -3,6 +3,14 @@
 ## Project Overview
 An interactive sales analytics dashboard built using Python and Plotly Dash to analyze sales performance and generate business insights.
 
+## Dashboard Preview
+
+![Interactive Sales Analytics Dashboard](assets/dashboard_preview.png)
+
+## Live Demo
+
+[View Live Dashboard](https://interactive-sales-analytics-dashboard-bmzy.onrender.com)
+
 ## Technologies Used
 - Python
 - Pandas
